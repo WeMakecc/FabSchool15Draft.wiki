@@ -1,10 +1,10 @@
 [Pagina Principale](https://github.com/FabSchool/FabSchool15)
 
-[Guida per i partecipanti] (wiki/guida)
+[Guida per i partecipanti] (guida)
 
-[Risorse fase Ideazione](wiki/RisorseIdeazione)
+[Risorse fase Ideazione](RisorseIdeazione)
 
-[Risorse Tecnologie](wiki/RisorseTecnologie)
+[Risorse Tecnologie](RisorseTecnologie)
 
 [Video interviste progetti nelle scuole
-](wiki/VideoIntervisteProgetti)
+](VideoIntervisteProgetti)
