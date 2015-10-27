@@ -73,9 +73,9 @@ Nello specifico:
 
 Portiamo qui ad esempio una mappa creata da un gruppo di ragazzi durante un workshop su tecnologie e disabilità.
 
-[Image: https://quip.com/-/blob/BUJAAAoW1Nq/fRzCIKSV_xytQHI0fKWvUA]
+![Mappa Stickino](raw/master/wikimages/stickino01.png)
 
-.
+
 ### Risorse ideazione
 
 In questa pagina abbiamo predisposto dei link utili per la fase di ideazione. Sono tutorial o video:
@@ -85,11 +85,13 @@ In questa pagina abbiamo predisposto dei link utili per la fase di ideazione. So
 
 Anche prototipare un oggetto significa fare un progetto. Per questo ci ostiniamo a parlare di progetto-oggetto. Se i ragazzi dovessero costruire un “servizio”, basato su un “sistema” per noi sarebbe sempre un progetto-oggetto esattamente come se dovessero ideare un vaso.
 
-Nell’ideazione è importante sapere che non è obbligatorio inventare qualcosa da costruire exnovo. Esiste anche la possibilità di modificare o hackerare qualcosa di esistente…
+Nell’ideazione è importante sapere che non è obbligatorio inventare qualcosa da costruire exnovo. Esiste anche la possibilità di modificare o hackerare qualcosa di esistente.
 
-Alcuni progetti realizzati nelle scuole:  [_https://cambridge.nuvustudio.com/discover_](https://cambridge.nuvustudio.com/discover)
+Alcuni progetti realizzati nelle scuole:
+[https://cambridge.nuvustudio.com/discover](https://cambridge.nuvustudio.com/discover)
 
-Interviste:_ _[_https://github.com/fabschool/fabschool15/wiki/VideoIntervisteProgetti_](https://github.com/fabschool/fabschool15/wiki/VideoIntervisteProgetti)
+Interviste:
+[https://github.com/fabschool/fabschool15/wiki/VideoIntervisteProgetti](https://github.com/fabschool/fabschool15/wiki/VideoIntervisteProgetti)
 
 ##Fattibilità
 
@@ -158,7 +160,7 @@ A questo punto la classe avrà elaborato sufficienti conoscenze per poter descri
 
 E’ possibile compilare il form [_(link al form)_](http:/#) in più riprese, consentendo quindi una compilazione per step.
 
-##Documentazione e comunicazione**
+##Documentazione e comunicazione
 
 C’è una grande differenza tra documentazione progettuale e comunicazione del progetto.
 
