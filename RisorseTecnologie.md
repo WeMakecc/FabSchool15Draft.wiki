@@ -5,10 +5,10 @@
 ###Cos’è 
 [http://www.mcmajan.com/mcmajanwpr/?p=1823](http://www.mcmajan.com/mcmajanwpr/?p=1823)
 
-###Da dove inziare: 
+###Da dove inziare 
 [http://www.mauroalfieri.it/elettronica/progetto-arduino-dove-iniziare.html](http://www.mauroalfieri.it/elettronica/progetto-arduino-dove-iniziare.html)
 
-###Una guida approfondita: 
+###Una guida approfondita 
 [http://www.istitutovolterra.it/dipartimenti/elettronica/documenti/Telecomunicazioni%20Volume%201.3%20Classe%203%C2%B0%20(Arduino).pdf](http://www.istitutovolterra.it/dipartimenti/elettronica/documenti/Telecomunicazioni%20Volume%201.3%20Classe%203%C2%B0%20(Arduino).pdf)
 
 ###Alcuni componenti 
@@ -35,7 +35,7 @@ cerca le voci su Wikipedia
 ##Intro 
 [http://www.slideshare.net/FablabItalia?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview](http://www.slideshare.net/FablabItalia?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview)
 
-###Tutorial:
+###Tutorial
 
 - Tinkercad: [_https://www.youtube.com/watch?v=mXoNYD569zo_](https://www.youtube.com/watch?v=mXoNYD569zo)
 
@@ -43,11 +43,11 @@ cerca le voci su Wikipedia
 
 - Fusion [_https://www.youtube.com/playlist?list=PLYenoOAM92DhkiaNSK_xRumJ2Mq2UOKe__](https://www.youtube.com/playlist?list=PLYenoOAM92DhkiaNSK_xRumJ2Mq2UOKe_)
 
-###Esempi di progetti con 3d printer: 
+###Esempi di progetti con 3d printer 
 
 - [_http://www.instructables.com/howto/3d/_](http://www.instructables.com/howto/3d/)
 
-###Software:
+###Software
 
 - Thikercad:  [_https://www.tinkercad.com/_](https://www.tinkercad.com/)  software online
 
@@ -60,17 +60,18 @@ cerca le voci su Wikipedia
 ###Cosè? 
 [http://wiki.wemake.cc/Laser_cut_-_how_to_](http://wiki.wemake.cc/Laser_cut_-_how_to)
 
-###Come funziona: [_https://www.youtube.com/watch?v=MiKm9QhPTjI_](https://www.youtube.com/watch?v=MiKm9QhPTjI)
+###Come funziona 
+[_https://www.youtube.com/watch?v=MiKm9QhPTjI_](https://www.youtube.com/watch?v=MiKm9QhPTjI)
 
-###Intro: 
+###Intro 
 [http://www.slideshare.net/FablabItalia?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview](http://www.slideshare.net/FablabItalia?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview)
 
-###Tutorial:
+###Tutorial
 
 - Inkscape [_https://www.youtube.com/watch?v=Mcxkx02FikI&list=PLdSUbaRAp2bEjaqo2tNrsgFjuwzW9_759_](https://www.youtube.com/watch?v=Mcxkx02FikI&list=PLdSUbaRAp2bEjaqo2tNrsgFjuwzW9_759)
 
-###Esempi di progetti con lasercutter: 
+###Esempi di progetti con lasercutter 
 [http://www.instructables.com/howto/laser+cutter/](http://www.instructables.com/howto/laser+cutter/)
 
-###Software grafico: 
+###Software grafico 
 [https://inkscape.org/it/](https://inkscape.org/it/)
