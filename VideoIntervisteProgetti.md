@@ -12,7 +12,7 @@
 
 Nell’Istituto Vallauri di Fossano si è visto che sono le competenze e le abilità presenti nel gruppo che determinano la modalità di lavoro. Quando nel gruppo sono già presenti abilità (es. leadership) e competenze (es. project management) forti il progetto viene pensato e realizzato in completa autonomia dai ragazzi, quando queste competenze sono deboli o assenti il docente ha una funzione di stimolo e faciliatore nelle diverse fasi di brainstorming, ideazione e gestone dei tempi.
 
-
+**
 **Intervista n° 2**
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/fUohhD6WWQY/0.jpg)](http://www.youtube.com/watch?v=fUohhD6WWQY)
