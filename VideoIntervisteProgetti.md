@@ -4,7 +4,7 @@
 
 **Scuola:**ITS Aerospazio/Meccatronica Vallauri di Fossano (CN).
 
-**Progetto**: visionary balance. Una bilancia che tiene in equilibrio una pallina con la “forza della vista” della telecamera posta a una estremità. Informazioni sulla scuola:[ ](http://www.facebook.com/VallauriFossano)[pagina FB](http://www.facebook.com/VallauriFossano)
+**Progetto**: Visionary Balance. Una bilancia che tiene in equilibrio una pallina con la “forza della vista” della telecamera posta a una estremità. Informazioni sulla scuola:[ ](http://www.facebook.com/VallauriFossano)[pagina FB](http://www.facebook.com/VallauriFossano)
 
 *Tema: Come nasce e si sviluppa un processo di progettazione? Che ruolo deve tenere il docente? Quale l’autonomia degli studenti?*
 
@@ -14,7 +14,7 @@ Nell’Istituto Vallauri di Fossano si è visto che sono le competenze e le abil
 
 **Scuola: **I.I.S. "C.Facchinetti" di Castellanza (VA).
 
-**Progetto**:  AURAT.  Uno spettacolo robotico ideato per intrattenere e divertire i bambini ospedalizzati. I ragazzi hanno costruito i robot, ideato la sceneggiatura e infine costituito un’organizzazione di volontariato per portare lo spettacolo nei diversi ospedali. Per informazioni sul progetto:[ ](http://www.aurat.tk/)[http://www.aurat.tk/_](http://www.aurat.tk/)
+**Progetto**:  AURAT.  Uno spettacolo robotico ideato per intrattenere e divertire i bambini ospedalizzati. I ragazzi hanno costruito i robot, ideato la sceneggiatura e infine costituito un’organizzazione di volontariato per portare lo spettacolo nei diversi ospedali. Per informazioni sul progetto:[ ](http://www.aurat.tk/)[http://www.aurat.tk/](http://www.aurat.tk/)
 
 *Tema: il team*
 
@@ -32,7 +32,7 @@ L’intervista sottolinea l’importanza degli errori nel processo di progettazi
 
 **Scuola: **ITS Meccatronico di Vicenza
 
-**Progetto**: Crocchettamatic.  Dispositivo per la distribuzione di cibo e acqua per cani e gatti. Per informazioni sulla scuola:[ ](http://www.itsmeccatronico.it/)[http://www.itsmeccatronico.it_](http://www.itsmeccatronico.it/)
+**Progetto**: Crocchettamatic.  Dispositivo per la distribuzione di cibo e acqua per cani e gatti. Per informazioni sulla scuola:[ ](http://www.itsmeccatronico.it/)[http://www.itsmeccatronico.it](http://www.itsmeccatronico.it/)
 
 *Tema: il processo di ideazione*
 
