@@ -4,7 +4,7 @@ Welcome to the FabSchool15Draft wiki!
 
 [Risorse fase Ideazione](README.md)
 
-![](blob/master/wikimages/bisogno.jpg)
+![eee](/blob/master/wikimages/bisogno.jpg)
 
 ![lkjlkj](https://github.com/WeMakecc/FabSchool15Draft/blob/master/wikimages/bisogno.jpg)
 
