@@ -2,7 +2,7 @@
 
 **Intervista n° 1**
 
-**Scuola: **ITS Aerospazio/Meccatronica Vallauri di Fossano (CN).
+**Scuola**: ITS Aerospazio/Meccatronica Vallauri di Fossano (CN).
 
 **Progetto**: Visionary Balance. Una bilancia che tiene in equilibrio una pallina con la “forza della vista” della telecamera posta a una estremità. Informazioni sulla scuola:[ ](http://www.facebook.com/VallauriFossano)[pagina FB](http://www.facebook.com/VallauriFossano)
 
@@ -12,7 +12,7 @@ Nell’Istituto Vallauri di Fossano si è visto che sono le competenze e le abil
 
 **Intervista n° 2**
 
-**Scuola: **I.I.S. "C.Facchinetti" di Castellanza (VA).
+**Scuola**: I.I.S. "C.Facchinetti" di Castellanza (VA).
 
 **Progetto**:  AURAT.  Uno spettacolo robotico ideato per intrattenere e divertire i bambini ospedalizzati. I ragazzi hanno costruito i robot, ideato la sceneggiatura e infine costituito un’organizzazione di volontariato per portare lo spettacolo nei diversi ospedali. Per informazioni sul progetto:[ ](http://www.aurat.tk/)[http://www.aurat.tk/](http://www.aurat.tk/)
 
@@ -30,7 +30,7 @@ L’intervista sottolinea l’importanza degli errori nel processo di progettazi
 
 **Intervista n° 3**
 
-**Scuola: **ITS Meccatronico di Vicenza
+**Scuola**: ITS Meccatronico di Vicenza
 
 **Progetto**: Crocchettamatic.  Dispositivo per la distribuzione di cibo e acqua per cani e gatti. Per informazioni sulla scuola:[ ](http://www.itsmeccatronico.it/)[http://www.itsmeccatronico.it](http://www.itsmeccatronico.it/)
 
@@ -48,7 +48,7 @@ All’interno del team gli studenti si sono suddivisi i compiti in base alle com
 
 **Intervista n° 4**
 
-**Scuola: **I.T.S. Tullio Buzzi di Prato
+**Scuola**: I.T.S. Tullio Buzzi di Prato
 
 **Progetto**: Buzzi Space Trip è una sonda, un piccolo modulo spaziale, dotato di un computer di bordo, una serie di sensori ambientali e una action cam che è stata mandata nella Stratosfera per la rivelazione di una serie di dati e per effettuare una ripresa del globo terrestre. Per informazioni sul progetto:  http://www.thespacetrip.it/
 
@@ -58,7 +58,7 @@ Un progetto ambizioso accompagnato da un’importante fase di documentazione. Tr
 
 **Intervista n° 5**
 
-**Scuola: **Istituto Tecnico Tecnologico Aldo Moro di Passo Corese (Rieti)
+**Scuola**: Istituto Tecnico Tecnologico Aldo Moro di Passo Corese (Rieti)
 
 **Progetto**: Automazione e Ambiente. Un sistema automatizzato di monitoraggio e di ottimizzazione della raccolta differenziata presente nelle isole ecologiche. Per informazioni: [pagina FB](https://www.facebook.com/ITS-Meccatronico-Veneto-180446498744631/)
 
@@ -68,9 +68,9 @@ Un trasduttore di livello a ultrasuoni HC-SR04 collegato al microprocessore Ardu
 
 **Intervista n° 6**
 
-**Scuola: **ITIS "M.Giua"- Cagliari Gruppo Hi-Lab
+**Scuola**: ITIS "M.Giua"- Cagliari Gruppo Hi-Lab
 
-**Progetto: **4LIFE - Sistema anti abbandono involontario bambini in auto**. **Ausilio elettronico per scongiurare la dimenticanza  del bambino nel seggiolino quando si lascia l’autovettura. Un video sul progetto: [video](https://onedrive.live.com/?id=CFFF5B1B3F1E7C78!108&cid=CFFF5B1B3F1E7C78&group=0&parId=root&authkey=!AAJftgYTPsT3dKs&o=OneUp)
+**Progetto**: 4LIFE - Sistema anti abbandono involontario bambini in auto. Ausilio elettronico per scongiurare la dimenticanza  del bambino nel seggiolino quando si lascia l’autovettura. Un video sul progetto: [video](https://onedrive.live.com/?id=CFFF5B1B3F1E7C78!108&cid=CFFF5B1B3F1E7C78&group=0&parId=root&authkey=!AAJftgYTPsT3dKs&o=OneUp)
 
 *Tema: la spinta che fa nascere il progetto*
 
