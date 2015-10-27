@@ -4,7 +4,7 @@
 
 **Scuola:**ITS Aerospazio/Meccatronica Vallauri di Fossano (CN).
 
-**Progetto**: visionary balance. Una bilancia che tiene in equilibrio una pallina con la “forza della vista” della telecamera posta a una estremità. Informazioni sulla scuola:[ ](http://www.facebook.com/VallauriFossano)[_http://www.facebook.com/VallauriFossano_](http://www.facebook.com/VallauriFossano)
+**Progetto**: visionary balance. Una bilancia che tiene in equilibrio una pallina con la “forza della vista” della telecamera posta a una estremità. Informazioni sulla scuola:[ ](http://www.facebook.com/VallauriFossano)[pagina FB](http://www.facebook.com/VallauriFossano)
 
 *Tema: Come nasce e si sviluppa un processo di progettazione? Che ruolo deve tenere il docente? Quale l’autonomia degli studenti?*
 
