@@ -17,15 +17,17 @@
 ###Iniziare virtualmente
 [https://123d.circuits.io/](https://123d.circuits.io/)
 
-###Glossario: 
+###Glossario 
 cerca le voci su Wikipedia
 
 ###Esempi di progetti sviluppati con Arduino e rilasciati
 [http://www.instructables.com/howto/arduino/](http://www.instructables.com/howto/arduino/)
 
-###Sito ufficiale: [https://www.arduino.cc/](https://www.arduino.cc/)
+###Sito ufficiale
+[https://www.arduino.cc/](https://www.arduino.cc/)
 
-###Software da scaricare (è l’IDE): [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
+###Software da scaricare (è l’IDE)
+[https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
 
 ##3D PRINTING
 
