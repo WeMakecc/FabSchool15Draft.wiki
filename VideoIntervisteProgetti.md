@@ -52,9 +52,9 @@ All’interno del team gli studenti si sono suddivisi i compiti in base alle com
 
 **Progetto**: Buzzi Space Trip è una sonda, un piccolo modulo spaziale, dotato di un computer di bordo, una serie di sensori ambientali e una action cam che è stata mandata nella Stratosfera per la rivelazione di una serie di dati e per effettuare una ripresa del globo terrestre. Per informazioni sul progetto:  http://www.thespacetrip.it/
 
-*Tema: documentazione del progetto*
+*Tema: documentazione e comunicazione del progetto*
 
-Un progetto ambizioso accompagnato da un’importante fase di documentazione. Tra i prodotti realizzati anche un documentario che sfrutta le riprese della sonda ed evidenza le fasi di sviluppo di questa incredibile esperienza scolastica. Il messaggio che il team intende diffondere è quello di una scuola in grado di realizzare progetti concreti e di accompagnare iniziative audaci appoggiando gli sforzi, l’impegno e il lavoro degli studenti.  Un progetto temerario che sottolinea le potenzialità e la ricchezza della scuola.
+Un progetto ambizioso accompagnato da un’importante fase di documentazione. Tra i prodotti di comunicazione realizzati anche un documentario che sfrutta le riprese della sonda ed evidenza le fasi di sviluppo di questa incredibile esperienza scolastica. Il messaggio che il team intende diffondere è quello di una scuola in grado di realizzare progetti concreti e di accompagnare iniziative audaci appoggiando gli sforzi, l’impegno e il lavoro degli studenti.  Un progetto temerario che sottolinea le potenzialità e la ricchezza della scuola.
 
 **Intervista n° 5**
 
