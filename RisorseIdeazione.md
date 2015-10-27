@@ -2,9 +2,8 @@
 
 ##Manuali
 Qui alcuni link che aiutano gli insegnanti a conoscere il design thinking. Come esempio rimandiamo al video della ONG Project H Design 
-[_https://vimeo.com/121906128_](https://vimeo.com/121906128)
 
-[sito EN](http://www.teachthought.com/teaching/45-design-thinking-resources-for-educators/)
+[![](http://i.imgur.com/yra6rkQ.jpg)<br>No Reason To Be Bored](https://vimeo.com/121906128)   &nbsp; &nbsp; - &nbsp; &nbsp; [sito EN](http://www.teachthought.com/teaching/45-design-thinking-resources-for-educators/)
 
 ##Metodologia
 In questa pagina è possibile trovare delle schede di spiegazioni sul metodo della [_D.School di Stanford_](http://dschool.stanford.edu/use-our-methods/). Il brainstorming, la mappa mentale, la selezione di una idea, la prototipazione ecc.
