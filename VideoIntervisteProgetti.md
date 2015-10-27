@@ -1,6 +1,6 @@
 # **PROGETTI NELLE SCUOLE**
 
-**Intervista n° 1:**
+**Intervista n° 1**
 
 **Scuola:**ITS Aerospazio/Meccatronica Vallauri di Fossano (CN).
 
@@ -10,7 +10,7 @@
 
 Nell’Istituto Vallauri di Fossano si è visto che sono le competenze e le abilità presenti nel gruppo che determinano la modalità di lavoro. Quando nel gruppo sono già presenti abilità (es. leadership) e competenze (es. project management) forti il progetto viene pensato e realizzato in completa autonomia dai ragazzi, quando queste competenze sono deboli o assenti il docente ha una funzione di stimolo e faciliatore nelle diverse fasi di brainstorming, ideazione e gestone dei tempi.
 
-**Intervista n° 2:**
+**Intervista n° 2**
 
 **Scuola: **I.I.S. "C.Facchinetti" di Castellanza (VA).
 
@@ -28,7 +28,7 @@ Risolvere un problema significa trovare una soluzione partendo dalle risorse (co
 
 L’intervista sottolinea l’importanza degli errori nel processo di progettazione.E’ importante rilevare gli errori perché dagli errori si impara. Sbagliando si attiva un processo di riprogettazione: l’errore è un’opportunità di revisione e di migioramento.
 
-**Intervista 3**
+**Intervista n° 3**
 
 **Scuola: **ITS Meccatronico di Vicenza
 
