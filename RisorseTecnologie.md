@@ -1,6 +1,6 @@
 #Tecnologie
 
-![](raw/master/wikimages/iconetecnologie.jpg)
+![](../wikimages/iconetecnologie.jpg)
 
 ##Arduino
 
