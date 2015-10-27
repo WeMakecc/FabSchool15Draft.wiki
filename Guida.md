@@ -1,6 +1,8 @@
 # Guida - Fabschool 2015
 
-[TOC]
+[Introduzione](/#Introduzione)
+
+[Come Procedere](/#Introduzione)
 
 ##Introduzione
 
