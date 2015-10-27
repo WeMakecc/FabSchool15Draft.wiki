@@ -71,11 +71,13 @@ In ogni caso il docente, qui con un ruolo di mediatore, deve adottare un approcc
 L’identificazione del bisogno mette in luce le caratteristiche principali dell’idea. Come in una sorta di mappa concettuale cerchiamo di mettere in luce e collegare tra loro gli elementi su cui deve essere ideato il progetto.
 Nello specifico:
 
+![](https://raw.githubusercontent.com/FabSchool/FabSchool15/master/wikimages/bisogno.jpg)
+
 ###L’esempio di Stickino
 
 Portiamo qui ad esempio una mappa creata da un gruppo di ragazzi durante un workshop su tecnologie e disabilità.
 
-![lkjlkj](raw/master/wikimages/bisogno.jpg)
+![](https://raw.githubusercontent.com/FabSchool/FabSchool15/master/wikimages/stickino01.jpg)
 
 
 ### Risorse ideazione
