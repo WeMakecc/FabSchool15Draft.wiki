@@ -2,7 +2,7 @@
 
 **Intervista n° 1**
 
-**Scuola:**ITS Aerospazio/Meccatronica Vallauri di Fossano (CN).
+**Scuola: **ITS Aerospazio/Meccatronica Vallauri di Fossano (CN).
 
 **Progetto**: Visionary Balance. Una bilancia che tiene in equilibrio una pallina con la “forza della vista” della telecamera posta a una estremità. Informazioni sulla scuola:[ ](http://www.facebook.com/VallauriFossano)[pagina FB](http://www.facebook.com/VallauriFossano)
 
