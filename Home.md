@@ -4,5 +4,6 @@ Welcome to the FabSchool15Draft wiki!
 
 [Risorse fase Ideazione](README.md)
 
-![wikimages/bisogno.jpg]
+[[wikimages/bisogno.jpg]]
+
 ![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
