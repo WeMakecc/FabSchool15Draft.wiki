@@ -12,7 +12,7 @@
 [http://www.istitutovolterra.it/dipartimenti/elettronica/documenti/Telecomunicazioni%20Volume%201.3%20Classe%203%C2%B0%20(Arduino).pdf](http://www.istitutovolterra.it/dipartimenti/elettronica/documenti/Telecomunicazioni%20Volume%201.3%20Classe%203%C2%B0%20(Arduino).pdf)
 
 ###Alcuni componenti 
-[_http://www.adrirobot.it/arduino/applicazioni_arduino.htm_](http://www.adrirobot.it/arduino/applicazioni_arduino.htm)
+[http://www.adrirobot.it/arduino/applicazioni_arduino.htm_](http://www.adrirobot.it/arduino/applicazioni_arduino.htm)
 
 ###Iniziare virtualmente
 [https://123d.circuits.io/](https://123d.circuits.io/)
@@ -47,7 +47,7 @@ cerca le voci su Wikipedia
 
 ###Esempi di progetti con 3d printer 
 
-- [_http://www.instructables.com/howto/3d/_](http://www.instructables.com/howto/3d/)
+- [http://www.instructables.com/howto/3d/_](http://www.instructables.com/howto/3d/)
 
 ###Software
 
@@ -63,7 +63,7 @@ cerca le voci su Wikipedia
 [http://wiki.wemake.cc/Laser_cut_-_how_to_](http://wiki.wemake.cc/Laser_cut_-_how_to)
 
 ###Come funziona 
-[_https://www.youtube.com/watch?v=MiKm9QhPTjI_](https://www.youtube.com/watch?v=MiKm9QhPTjI)
+[https://www.youtube.com/watch?v=MiKm9QhPTjI_](https://www.youtube.com/watch?v=MiKm9QhPTjI)
 
 ###Intro 
 [http://www.slideshare.net/FablabItalia?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview](http://www.slideshare.net/FablabItalia?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview)
