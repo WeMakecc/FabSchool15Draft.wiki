@@ -1,5 +1,6 @@
 # Guida - Fabschool 2015
-_TOC_
+
+[[_TOC_]]
 
 ##Introduzione
 
