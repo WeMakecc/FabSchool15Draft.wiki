@@ -1,3 +1,5 @@
 Welcome to the FabSchool15Draft wiki!
 
-[Risorse per fase Ideazione](wiki/RisorseIdeazione)
+[Risorse fase Ideazione](wiki/RisorseIdeazione)
+
+Riso
