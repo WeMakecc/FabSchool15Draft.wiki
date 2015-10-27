@@ -73,7 +73,7 @@ Nello specifico:
 
 Portiamo qui ad esempio una mappa creata da un gruppo di ragazzi durante un workshop su tecnologie e disabilità.
 
-![Mappa Stickino](raw/master/wikimages/bisogno.jpg)
+![Mappa Stickino](/raw/master/wikimages/bisogno.jpg)
 
 
 ### Risorse ideazione
