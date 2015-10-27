@@ -49,6 +49,8 @@ All’interno del team gli studenti si sono suddivisi i compiti in base alle com
 **Intervista n° 4**
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Hpn7qsb7ghg" frameborder="0" allowfullscreen></iframe>
 
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Hpn7qsb7ghg/0.jpg)](http://www.youtube.com/watch?v=Hpn7qsb7ghg)
+
 **Scuola**: I.T.S. Tullio Buzzi di Prato
 
 **Progetto**: Buzzi Space Trip è una sonda, un piccolo modulo spaziale, dotato di un computer di bordo, una serie di sensori ambientali e una action cam che è stata mandata nella Stratosfera per la rivelazione di una serie di dati e per effettuare una ripresa del globo terrestre. Per informazioni sul progetto:  http://www.thespacetrip.it/
