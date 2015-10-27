@@ -1,5 +1,7 @@
 #Tecnologie
 
+![](raw/master/wikimages/iconetecnologie.jpg)
+
 ##Arduino
 
 ####Cos’è:

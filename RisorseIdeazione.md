@@ -1,4 +1,4 @@
-#IDEAZIONE
+#Ideazione
 
 ##Manuali
 Qui alcuni link che aiutano gli insegnanti a conoscere il design thinking. Come esempio rimandiamo al video della ONG Project H Design 
