@@ -14,7 +14,7 @@ Nell’Istituto Vallauri di Fossano si è visto che sono le competenze e le abil
 
 **Scuola: **I.I.S. "C.Facchinetti" di Castellanza (VA).
 
-**Progetto**:  AURAT.  Uno spettacolo robotico ideato per intrattenere e divertire i bambini ospedalizzati. I ragazzi hanno costruito i robot, ideato la sceneggiatura e infine costituito un’organizzazione di volontariato per portare lo spettacolo nei diversi ospedali. Per informazioni sul progetto:[ ](http://www.aurat.tk/)[_http://www.aurat.tk/_](http://www.aurat.tk/)
+**Progetto**:  AURAT.  Uno spettacolo robotico ideato per intrattenere e divertire i bambini ospedalizzati. I ragazzi hanno costruito i robot, ideato la sceneggiatura e infine costituito un’organizzazione di volontariato per portare lo spettacolo nei diversi ospedali. Per informazioni sul progetto:[ ](http://www.aurat.tk/)[http://www.aurat.tk/_](http://www.aurat.tk/)
 
 *Tema: il team*
 
@@ -26,13 +26,13 @@ In questo progetto il team è stato rafforzato anche dalla spinta emotiva legata
 
 Risolvere un problema significa trovare una soluzione partendo dalle risorse (conoscenze, materie ecc) che si hanno a disposizione. Qui un esempio di problem solving che parte da un’idea intuitiva.
 
-L’intervista sottolinea l’importanza degli errori nel processo di progettazione.E’ importante rilevare gli errori perché dagli errori si impara. Sbagliando si attiva un processo di riprogettazione: l’errore è un’opportunità di revisione e di migioramento.
+L’intervista sottolinea l’importanza degli errori nel processo di progettazione. E’ importante rilevare gli errori perché dagli errori si impara. Sbagliando si attiva un processo di riprogettazione: l’errore è un’opportunità di revisione e di miglioramento.
 
 **Intervista n° 3**
 
 **Scuola: **ITS Meccatronico di Vicenza
 
-**Progetto**: Crocchettamatic.  Dispositivo per la distribuzione di cibo e acqua per cani e gatti. Per informazioni sulla scuola:[ ](http://www.itsmeccatronico.it/)[_http://www.itsmeccatronico.it_](http://www.itsmeccatronico.it/)
+**Progetto**: Crocchettamatic.  Dispositivo per la distribuzione di cibo e acqua per cani e gatti. Per informazioni sulla scuola:[ ](http://www.itsmeccatronico.it/)[http://www.itsmeccatronico.it_](http://www.itsmeccatronico.it/)
 
 *Tema: il processo di ideazione*
 
