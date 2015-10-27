@@ -6,4 +6,6 @@ Welcome to the FabSchool15Draft wiki!
 
 ![](blob/master/wikimages/bisogno.jpg)
 
+![lkjlkj](https://github.com/WeMakecc/FabSchool15Draft/blob/master/wikimages/bisogno.jpg)
+
 ![](https://github.com/github/training-kit/blob/master/images/professortocat.png)
