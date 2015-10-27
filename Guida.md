@@ -2,7 +2,7 @@
 
 [Introduzione](Guida#introduzione)
 
-[Come Procedere](/#Introduzione)
+[Come Procedere](Guida#come-procedere)
 
 ##Introduzione
 
@@ -108,7 +108,7 @@ Per fare una valutazione circa la fattibilità del progetto pensato abbiamo stab
 * il progetto-oggetto non dovrà avere un costo superiore a 150 euro
 * il progetto-oggetto dovrà essere documentato (foto, video, disegni, racconti, diagrammi, prototipi in cartone ecc.) in ogni sua fase e anche comunicato (video, presentazioni, siti, blog, pagine social, audio, drammatizzazione, canzone ecc.)
 
-##La scelta del progetto**
+##La scelta del progetto
 
 Sulla base degli elementi sin qui sviluppati ci sentiamo di affermare che a questo punto ogni classe dovrebbe aver pensato ad almeno 4 progetti, ideati nei sottogruppi.
 
@@ -154,7 +154,7 @@ Le tecnologie che presenta FabSchool sono disponibili in rete con software [_Ope
 
 Abbiamo predisposto per venirvi incontro una specie di guida alle tecnologie che vi è utile anche per prendere dimestichezza con gli strumenti e le macchine che utilizzeremo.
 
-_Tutorial: _[_https://github.com/fabschool/fabschool15/wiki/RisorseTecnologie_](https://github.com/fabschool/fabschool15/wiki/RisorseTecnologie)
+[RisorseTecnologie](/wiki/RisorseTecnologie)
 
 ##Invio del progetto
 
