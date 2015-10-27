@@ -47,7 +47,6 @@ La fase di implementazione è stata accompagnata da un piano di realizzazione sc
 All’interno del team gli studenti si sono suddivisi i compiti in base alle competenze. Ciascuno è stato responsabile di una parte del processo di progettazione (es. software, elettronica ecc). All’interno del gruppo, secondo le basi del cooperative learning, ciascuno riportava e discuteva il proprio lavoro. Il team ha lavorato per raggiungere un obiettivo comune: costruire il prototipo del progetto.  E’ stata applicato il metodo A3 per la condivisione e la verifica di ciascuna fase di progetto
 
 **Intervista n° 4**
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Hpn7qsb7ghg" frameborder="0" allowfullscreen></iframe>
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Hpn7qsb7ghg/0.jpg)](http://www.youtube.com/watch?v=Hpn7qsb7ghg)
 
