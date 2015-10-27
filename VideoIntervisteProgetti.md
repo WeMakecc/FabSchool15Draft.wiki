@@ -60,7 +60,7 @@ Un progetto ambizioso accompagnato da un’importante fase di documentazione. Tr
 
 **Scuola: **Istituto Tecnico Tecnologico Aldo Moro di Passo Corese (Rieti)
 
-**Progetto**: Automazione e Ambiente. Un sistema automatizzato di monitoraggio e di ottimizzazione della raccolta differenziata presente nelle isole ecologiche. Per informazioni:[ ](https://www.facebook.com/ITS-Meccatronico-Veneto-180446498744631/)[_https://www.facebook.com/ITS-Meccatronico-Veneto-180446498744631/_](https://www.facebook.com/ITS-Meccatronico-Veneto-180446498744631/)
+**Progetto**: Automazione e Ambiente. Un sistema automatizzato di monitoraggio e di ottimizzazione della raccolta differenziata presente nelle isole ecologiche. Per informazioni: [pagina FB](https://www.facebook.com/ITS-Meccatronico-Veneto-180446498744631/)
 
 *Tema: le tecnologie utilizzate*
 
@@ -70,7 +70,7 @@ Un trasduttore di livello a ultrasuoni HC-SR04 collegato al microprocessore Ardu
 
 **Scuola: **ITIS "M.Giua"- Cagliari Gruppo Hi-Lab
 
-**Progetto: **4LIFE - Sistema anti abbandono involontario bambini in auto**. **Ausilio elettronico per scongiurare la dimenticanza  del bambino nel seggiolino quando si lascia l’autovettura. Un video sul progetto:[ ](https://onedrive.live.com/?id=CFFF5B1B3F1E7C78!108&cid=CFFF5B1B3F1E7C78&group=0&parId=root&authkey=!AAJftgYTPsT3dKs&o=OneUp)[_https://onedrive.live.com/?id=CFFF5B1B3F1E7C78!108&cid=CFFF5B1B3F1E7C78&group=0&parId=root&authkey=!AAJftgYTPsT3dKs&o=OneUp_](https://onedrive.live.com/?id=CFFF5B1B3F1E7C78!108&cid=CFFF5B1B3F1E7C78&group=0&parId=root&authkey=!AAJftgYTPsT3dKs&o=OneUp)
+**Progetto: **4LIFE - Sistema anti abbandono involontario bambini in auto**. **Ausilio elettronico per scongiurare la dimenticanza  del bambino nel seggiolino quando si lascia l’autovettura. Un video sul progetto: [video](https://onedrive.live.com/?id=CFFF5B1B3F1E7C78!108&cid=CFFF5B1B3F1E7C78&group=0&parId=root&authkey=!AAJftgYTPsT3dKs&o=OneUp)
 
 *Tema: la spinta che fa nascere il progetto*
 
