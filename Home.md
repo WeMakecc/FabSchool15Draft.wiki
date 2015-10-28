@@ -4,6 +4,8 @@
 
 [Guida per i partecipanti] (guida)
 
+[Guida per i partecipanti - 2] (http://wemakecc.github.io/FabSchool15Draft/Guida.html)
+
 [Risorse fase Ideazione](RisorseIdeazione)
 
 [Risorse Tecnologie](RisorseTecnologie)
